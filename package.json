@@ -1,0 +1,1 @@
+{"description":"One funny line spoken by the fridge light at 3 a.m., in 160 characters or fewer.","engines":{"node":">=22"},"license":"MIT","name":"u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
